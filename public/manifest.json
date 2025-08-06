@@ -1,25 +1,43 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
-  "icons": [
-    {
-      "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "logo192.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "logo512.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    }
+  "manifest_version": 3,
+  "name": "LinkedIn Analytics Extension",
+  "description": "Analyze and enhance LinkedIn posts",
+  "version": "1.0",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "LinkedIn Analytics"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "sidePanel"
   ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "icons": {
+    "16": "logo192.png",
+    "48": "logo192.png",
+    "128": "logo192.png"
+  },
+  "host_permissions": [
+    "https://*.linkedin.com/*"
+  ],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "content_scripts": [{
+    "matches": ["https://*.linkedin.com/*"],
+    "js": ["/contentScript.js"],
+    "css": []
+  }],
+  "web_accessible_resources": [{
+    "resources": ["logo192.png"],
+    "matches": ["https://*.linkedin.com/*"]
+  }]
 }

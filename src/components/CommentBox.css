@@ -1,0 +1,101 @@
+.comment-box {
+  margin-top: 8px;
+  padding: 0 16px 12px;
+}
+
+.display-flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.justify-space-between {
+  justify-content: space-between;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.comments-comment-box-comment__text-editor {
+  margin-bottom: 8px;
+}
+
+.editor-container {
+  background-color: #f3f2ef;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  min-height: 96px;
+  padding: 12px;
+}
+
+.editor-content {
+  height: 100%;
+}
+
+.ql-editor {
+  min-height: 72px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.9);
+  outline: none;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.ql-editor[data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}
+
+/* LinkedIn Button Styles */
+.artdeco-button {
+  border: 0;
+  cursor: pointer;
+  overflow: hidden;
+  text-align: center;
+  transition-duration: 167ms;
+  transition-property: background-color,box-shadow,color;
+  transition-timing-function: cubic-bezier(0,0,.2,1);
+  vertical-align: middle;
+}
+
+.artdeco-button--circle {
+  border-radius: 50%;
+  padding: 6px;
+  margin-right: 4px;
+}
+
+.artdeco-button--muted {
+  background-color: transparent;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.artdeco-button--tertiary:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.artdeco-button--primary {
+  background-color: #0a66c2;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 16px;
+  padding: 6px 16px;
+}
+
+.artdeco-button--primary:hover {
+  background-color: #004182;
+}
+
+.artdeco-button--1 {
+  font-size: 14px;
+  min-height: 32px;
+  padding: 6px 16px;
+}
+
+.comments-comment-box__submit-button {
+  margin-left: 8px;
+}
